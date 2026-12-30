@@ -2,7 +2,7 @@
 
 <p align="center"
 
- $\color{##ffffff}{\text{♡ ⠀𓏼⠀ rei . aizawa comf⠀ , she . they , English - German  , 18  ⠀.}}$
+ $\color{##ffffff}{\text{♡ ⠀𓏼⠀ rei . aizawa comf⠀ ,  she . they , English - German  , 18  ⠀.}}$
 
  <p align="center"
 
