@@ -8,11 +8,11 @@
 
   <p align="center">
 <sub><a href="https://eerasure.straw.page">strawpage</
-<p align="center"></sub>
+<p align="center"></sub> 
 
-
+              
  
-<img src="https://files.catbox.moe/z236yb.jpg" alt="Header" width="1000">
+ <img src="https://files.catbox.moe/z236yb.jpg" alt="Header" width="1000">
 
 <!--
 **aizawasscarf/aizawasscarf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
