@@ -7,14 +7,10 @@
  <p align="center"
 
   <p align="center">
-  <sub><a href="https://eerasure.straw.page">strawpage</$\color{#A14708}{\te
-  
-  <sub><a href="https://reinydayz.atabook.org"/>atabook</$\color{#A14708}{\te
-<p align="center"></sub> 
+  <sub><a href="https://reinydayz.atabook.org/">atabook</a> $\color{##919191}{♡}$ <a href="https://eerasure.straw.page/">strawpage</a> 
+<p align="center"></sub>
  
-
-<p align="center">
-              
+             
  <img src="https://files.catbox.moe/z236yb.jpg" alt="Header" width="1000">
 
 <!--
