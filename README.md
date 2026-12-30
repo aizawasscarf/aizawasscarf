@@ -5,6 +5,10 @@
  $\color{##ffffff}{\text{♡ ⠀𓏼⠀ rei . aizawa comf⠀ , she . they , English - German  , 18  ⠀.}}$
 
  <p align="center"
+
+  <p align="center">
+<sub><a href="https://eerasure.straw.page">strawpage</
+<p align="center"></sub>
  
 <img src="https://files.catbox.moe/z236yb.jpg" alt="Header" width="1000">
 
