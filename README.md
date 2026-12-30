@@ -8,8 +8,7 @@
 
   <p align="center">
 <sub><a href="https://eerasure.straw.page">strawpage</
-<p align="center"></sub> 
- $\color{#A14708}{\te
+<p align="center"></sub> $\color{#A14708}{\te
  
 
 <p align="center">
