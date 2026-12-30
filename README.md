@@ -9,7 +9,7 @@
   <p align="center">
   <sub><a href="https://eerasure.straw.page">strawpage</$\color{#A14708}{\te
   
-   <sub><a href="https://reinydayz.atabook.org"/>atabook</$\color{#A14708}{\te
+  <sub><a href="https://reinydayz.atabook.org"/>atabook</$\color{#A14708}{\te
 <p align="center"></sub> 
  
 
