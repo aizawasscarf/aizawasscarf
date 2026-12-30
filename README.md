@@ -9,6 +9,8 @@
   <p align="center">
 <sub><a href="https://eerasure.straw.page">strawpage</
 <p align="center"></sub>
+
+
  
 <img src="https://files.catbox.moe/z236yb.jpg" alt="Header" width="1000">
 
