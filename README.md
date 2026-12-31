@@ -7,7 +7,7 @@
  <p align="center"
 
   <p align="center">
-  <sub><a href="https://reinydayz.atabook.org/">atabook</a> $\color{##919191}{♡}$ <a href="https://eerasure.straw.page/">strawpage</a> 
+  <sub><a href="https://reinydayz.atabook.org/">atabook</a> $\color{##919191}{♡}$ <a href="https://allmite.straw.page">strawpage</a> 
 <p align="center"></sub>
  
              
